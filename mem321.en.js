@@ -95,7 +95,7 @@ const MEM_BANK = {
        keys: [["Love", "I have loved you with an everlasting love, and drawn you with loving kindness", "31:3"], ["New", "I will make a new covenant with the house of Israel and with the house of Judah", "31:31"], ["Heart", "I will put my law in their inward parts, and write it in their heart", "31:33"]],
        pic: "A heart with a line of small words engraved on it; a gentle hand is leading a person forward, and in the sky the stars and the moon shine steadily." },
   32: { ask: ["Who does God say he is, and what question does he ask?", 27, 27], cloze: ["the God of all flesh", "too hard"],
-       keys: [["Field", "During the siege he buys the field in Anathoth", "32:9"], ["Deed", "Put the deeds in an earthen vessel, that they may last many days", "32:14"], ["Too hard", "Is there anything too hard for me?", "32:27"]],
+       keys: [["Field", "During the siege he buys the field in Anathoth", "32:2, 9"], ["Deed", "Put the deeds in an earthen vessel, that they may last many days", "32:14"], ["Too hard", "Is there anything too hard for me?", "32:27"]],
        pic: "A man in a besieged city holds a deed of purchase; outside the window are the enemy’s tents, and he puts the deed away in a clay jar, with God’s hand beside him." },
   33: { ask: ["God says, “Call to me.” What will he do?", 3, 3], cloze: ["Call to me", "answer you", "great and difficult things"],
        keys: [["Call", "Call to me, and I will answer you", "33:3"], ["Health", "I will bring this city health and cure, and I will cure them", "33:6"], ["Branch", "I will cause a Branch of righteousness to grow up to David", "33:15"]],
